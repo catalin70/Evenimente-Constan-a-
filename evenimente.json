@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-12-18T15:35:00+02:00",
+  "actualizat": "2026-12-18T15:40:00+02:00",
   "oras": "Constanța",
   "evenimente": [
     {
@@ -19,6 +19,14 @@
       "url": "https://www.facebook.com/events/1392351488959637/"
     },
     {
+      "titlu": "Exerciţii Falun Gong în aer liber –  Mangalia",
+      "inceput": "2026-12-19T13:00:00+0200",
+      "sfarsit": "2026-12-19T15:00:00+0200",
+      "locatie": "Mangalia",
+      "sursa": "Facebook – evenimente locale Constanța",
+      "url": "https://www.facebook.com/events/1809343252916655/"
+    },
+    {
       "titlu": "Exerciţii Falun Gong în aer liber – Constanţa",
       "inceput": "2026-12-20T09:00:00+0200",
       "sfarsit": "2026-12-20T11:00:00+0200",
@@ -33,6 +41,38 @@
       "locatie": "Casa de Cultură a Sindicatelor Constanța 2024",
       "sursa": "Facebook – evenimente locale Constanța",
       "url": "https://www.facebook.com/events/1034588283076191/"
+    },
+    {
+      "titlu": "Dinner & Make Friends Constanta - Max 8 Participants - Registration required.",
+      "inceput": "2027-01-20T19:30:00+0200",
+      "sfarsit": "2027-01-20T21:00:00+0200",
+      "locatie": "Mangia-Mangia",
+      "sursa": "Facebook – evenimente locale Constanța",
+      "url": "https://www.facebook.com/events/1229782238504368/"
+    },
+    {
+      "titlu": "📸 Întâlniri între prieteni & plimbare pentru fotografii / Make friends & Photowalk Meetup",
+      "inceput": "2027-01-30T09:30:00+0200",
+      "sfarsit": "2027-01-30T12:00:00+0200",
+      "locatie": "Constanța",
+      "sursa": "Facebook – evenimente locale Constanța",
+      "url": "https://www.facebook.com/events/1322281735667456/"
+    },
+    {
+      "titlu": "Make friends & BlaBla Language Exchange Constanța - Every other Tuesday - Recurrent event",
+      "inceput": "2027-02-09T20:00:00+0200",
+      "sfarsit": "2027-02-09T22:00:00+0200",
+      "locatie": "Irish Pub",
+      "sursa": "Facebook – evenimente locale Constanța",
+      "url": "https://www.facebook.com/events/3896872430603050/"
+    },
+    {
+      "titlu": "Sărbătorim 7 și 8 Martie",
+      "inceput": "2027-02-14T00:00:00+0200",
+      "sfarsit": null,
+      "locatie": "Blv Mamaia 312 D zona pescarie, pe plaja langa Hotel Malibu, 900001 Constanta, Romania",
+      "sursa": "Facebook – evenimente locale Constanța",
+      "url": "https://www.facebook.com/events/1871527983500068/"
     }
   ],
   "anunturi": [
